@@ -3,6 +3,7 @@
 Verantwoorde inzet van AI in het onderwijs: van beleid en compliance tot praktische tools.
 
 🌐 **Website:** [aigovernanceofficer.nl](https://aigovernanceofficer.nl)
+🌐 **Website:** [aitoolsforacademics.nl](https://aitoolsforacademics.nl)
 
 ---
 
